@@ -1,0 +1,103 @@
+2026-07-16 20:15:15.004 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 2300 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:15:15.007 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:15:16.719 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:15:16.868 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@67e0aca0
+2026-07-16 20:15:16.875 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:15:18.472 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 3.917 seconds (process running for 4.601)
+2026-07-16 20:18:27.957 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:18:27.959 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:18:31.883 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 2804 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:18:31.885 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:18:33.587 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:18:33.744 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2b2d7c0
+2026-07-16 20:18:33.746 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:18:35.342 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 3.972 seconds (process running for 4.7)
+2026-07-16 20:21:22.710 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:21:22.713 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:21:25.935 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 23624 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:21:25.937 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:21:27.612 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:21:27.764 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4cd54cdd
+2026-07-16 20:21:27.766 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:21:29.320 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 3.84 seconds (process running for 4.514)
+2026-07-16 20:22:35.906 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:22:35.911 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:22:39.358 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 20204 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:22:39.360 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:22:41.217 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:22:41.468 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@10773c30
+2026-07-16 20:22:41.469 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:22:43.266 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 4.509 seconds (process running for 5.237)
+2026-07-16 20:23:42.013 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:23:42.016 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:23:42.164 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 20204 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:23:42.164 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:23:42.631 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-07-16 20:23:42.709 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@41b3d0a2
+2026-07-16 20:23:42.709 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-07-16 20:23:43.026 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 0.916 seconds (process running for 64.997)
+2026-07-16 20:24:39.396 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-07-16 20:24:39.398 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-07-16 20:24:42.776 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 14620 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:24:42.779 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:24:44.554 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:24:44.690 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7340c2ce
+2026-07-16 20:24:44.691 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:24:46.346 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 4.03 seconds (process running for 4.691)
+2026-07-16 20:25:43.699 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:25:43.706 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:25:46.997 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 20444 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:25:47.000 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:25:48.754 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:25:48.895 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2219ae28
+2026-07-16 20:25:48.896 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:25:51.202 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 4.672 seconds (process running for 5.362)
+2026-07-16 20:25:52.931 [http-nio-8888-exec-2] INFO  s.d.s.impl.DepartmentServiceImpl - Thêm mới phòng ban Phòng dev 02 thành công
+2026-07-16 20:26:17.886 [http-nio-8888-exec-7] INFO  s.d.s.impl.DepartmentServiceImpl - Thêm mới phòng ban Phòng dev 03 thành công
+2026-07-16 20:27:02.847 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:27:02.851 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:30:20.561 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 19776 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:30:20.564 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:30:23.008 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:30:23.165 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@73a9c8f
+2026-07-16 20:30:23.167 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:30:24.978 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 5.808 seconds (process running for 6.891)
+2026-07-16 20:30:42.456 [http-nio-8888-exec-10] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 350 ms
+2026-07-16 20:30:51.663 [http-nio-8888-exec-1] INFO  s.d.s.impl.DepartmentServiceImpl - getListDepartments()
+2026-07-16 20:31:25.430 [http-nio-8888-exec-2] INFO  s.d.s.impl.DepartmentServiceImpl - Thêm mới phòng ban Phòng marketing thành công
+2026-07-16 20:32:31.582 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:32:31.585 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:32:34.241 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 10996 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:32:34.243 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:32:36.081 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:32:36.264 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@61f6998e
+2026-07-16 20:32:36.266 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:32:38.280 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 4.51 seconds (process running for 5.221)
+2026-07-16 20:34:31.434 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:34:31.438 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:34:34.183 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 12784 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:34:34.185 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:34:37.052 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:34:37.223 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@55a582
+2026-07-16 20:34:37.224 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:34:39.064 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 5.358 seconds (process running for 6.082)
+2026-07-16 20:34:48.967 [http-nio-8888-exec-9] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 345 ms
+2026-07-16 20:35:19.873 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:35:19.876 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:35:22.307 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 21460 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:35:22.309 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:35:24.154 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:35:24.299 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6f07e9f1
+2026-07-16 20:35:24.301 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:35:26.037 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 4.237 seconds (process running for 4.925)
+2026-07-16 20:35:30.221 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:35:30.225 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-16 20:35:33.832 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Starting DepartmentEmployeServiceApplication using Java 21.0.9 with PID 15956 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB260310\3. Web services\Session 11\department-employe-service)
+2026-07-16 20:35:33.835 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-16 20:35:35.641 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-16 20:35:35.907 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@30764f14
+2026-07-16 20:35:35.908 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-16 20:35:37.822 [restartedMain] INFO  s.d.DepartmentEmployeServiceApplication - Started DepartmentEmployeServiceApplication in 4.446 seconds (process running for 5.127)
+2026-07-16 20:36:09.615 [http-nio-8888-exec-8] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 487 ms
+2026-07-16 20:38:16.236 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-16 20:38:16.241 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
